@@ -30,3 +30,10 @@ When interfacing with the app’s log and add system, the app requests a food na
 When filtering the log system, the filter specification (e.g date or category) options are displayed and then requested, the food items for that person’s logs are checked and matches food items per filter specification, then displays the log with just desired items.
 
 The graph display systems allow users to select their preferred display, receives their filter specifications (if any), calculates yield proportions, sums, and amounts, draws either a pie chart or bar graph, then displays the graph to the user.
+
+# Scenario View
+
+The End-User actor is able to create an account or login to an existing account. Both of these processes are authenticated using the Auth0 service actor.
+The End-User actor is able to view their harvest log, add to their harvest log, view analytics as both a bar graph and pie chart and view a food atlas/wiki. These processes interact with the App Server actor, which is able to process and communicate the appropriate data.
+
+![Scenario View Diagram](https://cdn.discordapp.com/attachments/956147682890637375/972946335483445258/SD_-_Scenarios.png)
