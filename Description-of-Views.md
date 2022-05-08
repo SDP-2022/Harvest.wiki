@@ -64,3 +64,8 @@ Log has a one-to-many relationship with AddItem as a user can add many items to 
 Log has two children which are ViewBarGraph and ViewPieChart and Log has a one-to-many relationship with these two children as they can be many different graphs for one log entry. 
 User has a one to one relationship with the FoodAtlas as each user has only one FoodAtlas. 
 
+![login_state_diagram](https://user-images.githubusercontent.com/92527445/167318613-a91a8e0b-9243-4679-b46b-e600df03b2c8.jpg)
+
+![add_item_state_diagram(jpg)](https://user-images.githubusercontent.com/92527445/167318633-e53f285b-9742-46e8-a8ce-638babc747eb.jpg)
+
+
