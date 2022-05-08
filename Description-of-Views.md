@@ -21,7 +21,7 @@ The SQL server stores all the project’s data. It receives sql statements from 
 
 # Process View
 
-At runtime, the display for registering or logging in is display. If the user chooses to register, username, email and password are requested, then are entered, then added to the database of users to be authenticated for future reference. However, if the username or email is already taken, the page prompts entry of a new email/username that is not taken. The user is registered to the system, then subsequently automatically logged in and taken to the landing page (i.e. the log view).
+At runtime, the page for registering or logging is displayed. If the user chooses to register; username, email and password are requested, then are entered, then added to the database of users to be authenticated for future reference. However, if the username or email are already taken, the page prompts entry of a new email/username that is not taken. The user is registered to the system, then subsequently automatically logged in and taken to the landing page (i.e. the log view).
 
 When logging in subsequently, the user’s email and password are filled in, then validated. If the wrong email or password is entered, the user must re-enter the right details. When valid details are submitted and authenicated, the user’s log will and other app interfaces are displayed.
 
