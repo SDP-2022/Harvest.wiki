@@ -19,9 +19,7 @@ The web server is comprised of two main components:
 
 The SQL server stores all the project’s data. It receives sql statements from the web server, executes them and returns them to the communicator, and in turn back to the client to continue with its functions.
 
-# Logical View
-
-Process View
+# Process View
 
 At runtime, the display for registering or logging in is display. If the user chooses to register, username, email and password are requested, then are entered, then added to the database of users to be authenticated for future reference. However, if the username or email is already taken, the page prompts entry of a new email/username that is not taken. The user is registered to the system, then subsequently automatically logged in and taken to the landing page (i.e. the log view).
 
