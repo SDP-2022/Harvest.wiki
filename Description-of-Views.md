@@ -38,7 +38,7 @@ The End-User actor is able to view their harvest log, add to their harvest log, 
 
 ![Scenario View Diagram](https://cdn.discordapp.com/attachments/956147682890637375/972946335483445258/SD_-_Scenarios.png)
 
-#Description View
+# Description View
 
 The registration UI submits user registration through auth0 to the database.
 The database stores information and send feedback to the user and give them access to the log page
