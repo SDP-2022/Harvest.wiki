@@ -1,6 +1,7 @@
 blahblahblah
 
-Physical View
+#Physical View
+
 The project is made up of 3 components:
 
 •	The user client,
