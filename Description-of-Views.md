@@ -52,3 +52,15 @@ The garden Page will then display the Harvest log after refresh.
 
 The Hamburger menu makes it possible to switch from the log screen to the new two screens that show bar chart and pie chart respectively.
 Inside the Bar chart page or Pie Chart, there is a filter UI that submits the  plant credentials to the database that are required to draw the  graphs on their respective screens
+
+# Logical View
+
+The logical view is concerned with the functionality provided to the users, it consists of two diagrams the class diagrams and the state diagram. 
+The Class diagram has 8 classes which are the User, AddItem, Register, Log, Login, ViewBarGraph, ViewPieChart and FoodAtlas. 
+The relationships between the classes are as follows,  User has a one-to-one relationship with Register as a user can only register once with their credentials. 
+User has a one-to-many relationship with Login as a User can login in many times. 
+User has a one-to-one relationship with Log because the User can only have one log in their profile.
+Log has a one-to-many relationship with AddItem as a user can add many items to one log entry.
+Log has two children which are ViewBarGraph and ViewPieChart and Log has a one-to-many relationship with these two children as they can be many different graphs for one log entry. 
+User has a one to one relationship with the FoodAtlas as each user has only one FoodAtlas. 
+
