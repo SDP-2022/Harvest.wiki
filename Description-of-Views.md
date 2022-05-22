@@ -31,6 +31,8 @@ When filtering the log system, the filter specification (e.g date or category) o
 
 The graph display systems allow users to select their preferred display, receives their filter specifications (if any), calculates yield proportions, sums, and amounts, draws either a pie chart or bar graph, then displays the graph to the user.
 
+![](https://cdn.discordapp.com/attachments/973999854508453998/977243730182537296/processView.png)
+
 # Scenario View
 
 The End-User actor is able to create an account or login to an existing account. Both of these processes are authenticated using the Auth0 service actor.
@@ -51,7 +53,9 @@ The database searches for the required credentials and sends back a response to 
 The garden Page will then display the Harvest log after refresh.
 
 The Hamburger menu makes it possible to switch from the log screen to the new two screens that show bar chart and pie chart respectively.
-Inside the Bar chart page or Pie Chart, there is a filter UI that submits the  plant credentials to the database that are required to draw the  graphs on their respective screens
+Inside the Bar chart page or Pie Chart, there is a filter UI that submits the  plant credentials to the database that are required to draw the  graphs on their respective screens.
+
+![](https://cdn.discordapp.com/attachments/973999854508453998/977243730455175168/developmentView.png)
 
 # Logical View
 
