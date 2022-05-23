@@ -34,6 +34,8 @@ The graph display systems allow users to select their preferred display, receive
 ![](https://cdn.discordapp.com/attachments/973999854508453998/977243730182537296/processView.png)
 ![login seq](https://user-images.githubusercontent.com/101534815/169725707-5a833a0e-08c5-4fb9-b783-8f482068df79.png)
 ![registration seq drawio](https://user-images.githubusercontent.com/101534815/169725712-2c1be4a9-3949-4b15-9dae-9d9932999b29.png)
+![log seq drawio](https://user-images.githubusercontent.com/101534815/169726234-f0dfa71c-84cf-4f9f-bc4f-dc62f54bb117.png)
+![atlas seq drawio](https://user-images.githubusercontent.com/101534815/169726870-c443b14c-cb3d-475a-84b0-0920769b6cc5.png)
 
 
 
