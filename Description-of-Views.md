@@ -10,7 +10,7 @@ The project is made up of 3 components:
 
 The client is the app that the user uses and through use it requires data from the database in order to perform certain functions. It gets this data by sending http requests to the web server and processing the data that is returned. The headers of the http request contain all the information for what data to add to or retrieve from the database.
 
-https://cdn.discordapp.com/attachments/973999854508453998/977243729545035857/PhysicalView.png
+![deployment drawio](https://user-images.githubusercontent.com/101534815/169728059-1124b253-5038-4c5c-a75a-944c1a5d03cc.png)
 
 The web server is comprised of two main components:
 
