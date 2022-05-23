@@ -32,6 +32,10 @@ When filtering the log system, the filter specification (e.g date or category) o
 The graph display systems allow users to select their preferred display, receives their filter specifications (if any), calculates yield proportions, sums, and amounts, draws either a pie chart or bar graph, then displays the graph to the user.
 
 ![](https://cdn.discordapp.com/attachments/973999854508453998/977243730182537296/processView.png)
+![login seq](https://user-images.githubusercontent.com/101534815/169725707-5a833a0e-08c5-4fb9-b783-8f482068df79.png)
+![registration seq drawio](https://user-images.githubusercontent.com/101534815/169725712-2c1be4a9-3949-4b15-9dae-9d9932999b29.png)
+
+
 
 # Scenario View
 
