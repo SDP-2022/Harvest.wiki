@@ -10,6 +10,8 @@ The project is made up of 3 components:
 
 The client is the app that the user uses and through use it requires data from the database in order to perform certain functions. It gets this data by sending http requests to the web server and processing the data that is returned. The headers of the http request contain all the information for what data to add to or retrieve from the database.
 
+https://cdn.discordapp.com/attachments/973999854508453998/977243729545035857/PhysicalView.png
+
 The web server is comprised of two main components:
 
 •	The main.js is where the client sends the http requests to. It breaks down the requests to determine if the client wants to get information or to post to the database. Once it has determined this it will call the corresponding function in the communicator.js, which will return the relevant data or query results. It then returns these results to the client.
