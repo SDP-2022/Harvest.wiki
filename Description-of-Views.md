@@ -33,14 +33,18 @@ When filtering the log system, the filter specification (e.g date or category) o
 
 The graph display systems allow users to select their preferred display, receives their filter specifications (if any), calculates yield proportions, sums, and amounts, draws either a pie chart or bar graph, then displays the graph to the user.
 
+**Activity Diagrams:**
+
 ![](https://cdn.discordapp.com/attachments/973999854508453998/977243730182537296/processView.png)
+![log creation act diagram drawio](https://user-images.githubusercontent.com/101534815/171812759-58e42ffe-81c1-49cc-aca0-76be3c5a932f.png)
+
+**Sequence Diagrams:**
+
 ![login seq](https://user-images.githubusercontent.com/101534815/169725707-5a833a0e-08c5-4fb9-b783-8f482068df79.png)
 ![registration seq drawio](https://user-images.githubusercontent.com/101534815/169725712-2c1be4a9-3949-4b15-9dae-9d9932999b29.png)
 ![log seq drawio](https://user-images.githubusercontent.com/101534815/169726234-f0dfa71c-84cf-4f9f-bc4f-dc62f54bb117.png)
 ![atlas seq drawio](https://user-images.githubusercontent.com/101534815/169726870-c443b14c-cb3d-475a-84b0-0920769b6cc5.png)
 ![log creation seq drawio](https://user-images.githubusercontent.com/101534815/171810836-0cca19f9-3839-4371-8979-07eb9fc496de.png)
-
-
 
 
 # Scenario View
