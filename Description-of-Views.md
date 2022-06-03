@@ -38,6 +38,8 @@ The graph display systems allow users to select their preferred display, receive
 ![registration seq drawio](https://user-images.githubusercontent.com/101534815/169725712-2c1be4a9-3949-4b15-9dae-9d9932999b29.png)
 ![log seq drawio](https://user-images.githubusercontent.com/101534815/169726234-f0dfa71c-84cf-4f9f-bc4f-dc62f54bb117.png)
 ![atlas seq drawio](https://user-images.githubusercontent.com/101534815/169726870-c443b14c-cb3d-475a-84b0-0920769b6cc5.png)
+![log creation seq drawio](https://user-images.githubusercontent.com/101534815/171810836-0cca19f9-3839-4371-8979-07eb9fc496de.png)
+
 
 
 
