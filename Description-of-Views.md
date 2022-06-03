@@ -80,8 +80,11 @@ User has a one to one relationship with the FoodAtlas as each user has only one 
 
 ![add_item_state_diagram(jpg)](https://user-images.githubusercontent.com/92527445/167318633-e53f285b-9742-46e8-a8ce-638babc747eb.jpg)
 
+![log creation state diagram drawio](https://user-images.githubusercontent.com/101534815/171809116-19040de3-3191-417c-bb19-97191e7c7dda.png)
+
 <img width="460" alt="Screenshot 2022-05-23 at 04 18 02" src="https://user-images.githubusercontent.com/101534815/169731422-e89585ca-cc0b-4316-8068-51051ce9ad29.png">
 <img width="539" alt="Screenshot 2022-05-23 at 04 16 27" src="https://user-images.githubusercontent.com/101534815/169731427-71452632-6d6b-4216-bc32-cf03a5d97bd4.png">
+
 
 
 
